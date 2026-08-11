@@ -1,0 +1,6 @@
+{
+  "name": "Akand Furniture Website UI",
+  "description": "Complete responsive website UI for Akand Furniture featuring category catalogs, problem-solving combo packages, interior solutions, and custom quote calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
